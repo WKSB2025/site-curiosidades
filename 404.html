@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gabinete de Curiosidades: fatos curiosos sobre o universo, animais, história e mais</title>
+<meta name="description" content="Curiosidades surpreendentes organizadas em gavetas: universo, animais, corpo humano, mente, história, tecnologia, mistérios e casos reais.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday, curious and lively, an illustrated magazine
+   IDEA a cabinet of curiosities: seven drawers, each holding one drawn object
+   PICTURE the cabinet itself, seven illustrated drawers across an ultramarine field
+   COLOUR ultramarine field, white ground, saffron accent, one colour per drawer
+   TYPE Young Serif display + Figtree text
+   LAYOUT title across the top, cabinet full width below; drawers become a swipe row on phones */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1024);--ink:light-dark(#15172b,#eef0ff);--soft:light-dark(#5a5e78,#a9add0);--line:light-dark(#e3e5f0,#262a4a);--card:light-dark(#ffffff,#161936);--field:light-dark(#1f2bb8,#141a6e);--sun:#ffc23d;
+--c1:#e7a500;--c2:#2e9e5b;--c3:#6a4fe0;--c4:#e0433a;--c5:#c8693a;--c6:#0f8f8f;--c7:#1e88e5;--c8:#d6337a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Young Serif",Georgia,serif;font-weight:400;line-height:1.08;letter-spacing:-.01em;text-wrap:balance;margin:0}
+a{color:inherit}
+button{font:inherit;cursor:pointer}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(28px,4vw,64px);padding-inline:max(5vw,16px)}
+header.top{position:sticky;top:0;z-index:5;background:var(--field);color:#fff;padding:10px max(5vw,16px);border-bottom:1px solid rgba(255,255,255,.15)}
+header.top .wrap{display:flex;align-items:center;gap:20px}
+.logo{font-family:"Young Serif",Georgia,serif;font-size:20px;text-decoration:none;white-space:nowrap;display:flex;align-items:center;gap:10px}
+.logo svg{width:28px;height:28px}
+nav.scroll{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;flex:1}
+nav.scroll::-webkit-scrollbar{display:none}
+html{height:100%}
+nav.scroll a{flex:none;text-decoration:none;padding:10px 12px;border-radius:999px;font-weight:600;font-size:14px;opacity:.85}
+nav.scroll a:hover,nav.scroll a[aria-current=true]{background:rgba(255,255,255,.14);opacity:1}
+.hero{background:var(--field);color:#fff;padding-bottom:clamp(36px,5vw,72px)}
+.hero .head{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:end;margin-bottom:clamp(24px,3vw,40px)}
+.hero h1{font-size:clamp(36px,5.2vw,58px)}
+.hero p{margin:14px 0 0;font-size:17px;max-width:56ch;color:#dfe3ff}
+.tools{display:flex;flex-direction:column;gap:10px}
+.search{display:flex;align-items:center;gap:8px;background:#fff;color:#15172b;border-radius:14px;padding:0 6px 0 14px}
+.search input{flex:1;border:0;background:transparent;font:inherit;font-size:16px;padding:14px 0;outline:0;color:inherit}
+.search:focus-within{box-shadow:0 0 0 3px var(--sun)}
+.btn{min-height:44px;border:0;border-radius:12px;padding:10px 16px;font-weight:800;background:var(--sun);color:#1b1500}
+.btn:hover{filter:brightness(1.05)}.btn:focus-visible,a:focus-visible,.drawer:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.btn.ghost{background:transparent;color:inherit;border:1.5px solid currentColor}
+.count{font-size:14px;color:#c9ceff}
+.cabinet{background:#2a1a10;border-radius:18px;padding:12px;box-shadow:inset 0 0 0 4px #4a2f1d,0 18px 0 -6px rgba(0,0,0,.25)}
+.drawers{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:10px}
+.drawer{position:relative;border:0;text-decoration:none;border-radius:10px;padding:10px 8px 14px;background:linear-gradient(#fbf6ec,#efe4cf);color:#2a1a10;text-align:center;display:flex;flex-direction:column;align-items:center;gap:6px;transition:transform .25s}
+.drawer::after{content:"";width:34px;height:6px;border-radius:3px;background:#b08a4f;box-shadow:inset 0 -2px 0 #7d5e30}
+.drawer .ph{width:100%;height:auto;aspect-ratio:6/5}
+.drawer b{font-size:14px;line-height:1.2;min-height:2.4em;display:flex;align-items:center}
+.drawer small{font-size:13px;color:#7a6346}
+.drawer:hover{transform:translateY(-4px)}
+.drawer[aria-pressed=true]{background:linear-gradient(#fff,#fff3d6);box-shadow:0 0 0 3px var(--sun)}
+@media(prefers-reduced-motion:reduce){.drawer{transition:none}html{scroll-behavior:auto}}
+.day{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:clamp(16px,3vw,40px);align-items:center;border-bottom:1px solid var(--line)}
+.day .big{min-width:max-content;padding-right:8px;font-family:"Young Serif",Georgia,serif;font-size:clamp(44px,7vw,80px);line-height:1;color:var(--tc);white-space:nowrap}
+.day .lab{font-weight:800;color:var(--tc);font-size:14px}
+.day h2{font-size:clamp(26px,3vw,36px);margin:4px 0 8px}
+.day p{margin:0;max-width:68ch;color:var(--soft)}
+.sec{border-bottom:1px solid var(--line)}
+.sec .sh{display:flex;align-items:end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:22px}
+.sec h2{font-size:clamp(30px,3.6vw,44px);display:flex;align-items:center;gap:14px}
+.sec h2 svg{width:56px;height:47px;flex:none}
+.sec .sh p{margin:6px 0 0;color:var(--soft);max-width:60ch}
+.pill{font-size:13px;font-weight:800;padding:4px 10px;border-radius:999px;background:color-mix(in srgb,var(--tc) 16%,transparent);color:var(--tc);white-space:nowrap}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:16px}
+.card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 20px 16px;display:flex;flex-direction:column;gap:8px;border-top:6px solid var(--tc)}
+.card .n{font-family:"Young Serif",Georgia,serif;font-size:30px;line-height:1.1;color:var(--tc)}
+.card h3{font-size:21px}
+.card p{margin:0;color:var(--soft);flex:1}
+.card .row{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:6px}
+.card .src{font-size:13px;color:var(--soft)}
+.fav{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--soft);display:grid;place-items:center}
+.fav svg{width:20px;height:20px}
+.fav[aria-pressed=true]{color:var(--c4);border-color:color-mix(in srgb,var(--c4) 40%,transparent)}
+.card.flash{animation:flash 1.4s}
+@keyframes flash{0%{box-shadow:0 0 0 0 var(--sun)}30%{box-shadow:0 0 0 6px var(--sun)}100%{box-shadow:0 0 0 0 transparent}}
+.empty{padding:40px 0;color:var(--soft);font-size:18px}
+.favbar{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+footer{background:var(--field);color:#dfe3ff}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr);gap:32px}
+footer h3{color:#fff;font-size:26px;margin-bottom:8px}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+footer a{text-decoration:none}footer a:hover{text-decoration:underline}
+footer .fine{grid-column:1/-1;font-size:13px;color:#b7bdf5;border-top:1px solid rgba(255,255,255,.18);padding-top:16px}
+@media(max-width:900px){.hero .head{grid-template-columns:minmax(0,1fr)}.drawers{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:4px}.drawer{flex:0 0 132px;scroll-snap-align:start}.day{grid-template-columns:minmax(0,1fr)}footer .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}footer .wrap>div:first-child{grid-column:1/-1}}
+@media(max-width:600px){.logo span{display:none}.card h3{font-size:19px}}
+.tp .head{align-items:center}
+.back{display:inline-flex;align-items:center;gap:6px;min-height:44px;color:#fff;font-weight:700;text-decoration:none;margin-bottom:10px;opacity:.9}
+.back:hover{opacity:1;text-decoration:underline}
+.bigdrawer{background:#2a1a10;border-radius:18px;padding:12px;box-shadow:inset 0 0 0 4px #4a2f1d}
+.bigdrawer .drawer{width:100%;padding:18px 18px 16px;cursor:default}
+.bigdrawer .drawer:hover{transform:none}
+.bigdrawer .ph{max-height:180px}
+.tp{padding-top:clamp(20px,3vw,36px)}
+.tp .head{margin-bottom:0}
+@media(max-width:900px){.bigdrawer{max-width:300px}}
+@media(max-width:600px){.bigdrawer{max-width:200px}.bigdrawer .drawer{padding:10px}}
+.tp .meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.tp .pill{background:rgba(255,255,255,.16);color:#fff}
+.card .no{position:absolute;top:14px;right:16px;font-size:13px;font-weight:800;color:var(--soft)}
+.idx{display:grid;gap:14px}
+.trow{display:grid;grid-template-columns:150px minmax(0,1fr) auto;gap:clamp(14px,3vw,32px);align-items:center;text-decoration:none;background:var(--card);border:1px solid var(--line);border-left:8px solid var(--tc);border-radius:16px;padding:14px 20px 14px 14px;transition:transform .2s}
+.trow:hover{transform:translateX(4px)}
+.trow svg{width:100%;height:auto;background:linear-gradient(#fbf6ec,#efe4cf);border-radius:10px;padding:6px}
+.trow h3{font-size:clamp(22px,2.4vw,28px)}
+.trow p{margin:4px 0 8px;color:var(--soft)}
+.trow ul{margin:0;padding-left:18px;color:var(--ink);font-size:15px;columns:2;column-gap:28px}
+.trow .go{font-weight:800;color:var(--tc);white-space:nowrap}
+.pn{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.pn a{display:flex;align-items:center;gap:14px;text-decoration:none;border:1px solid var(--line);border-radius:16px;padding:12px 16px;background:var(--card);min-height:80px}
+.pn a:hover{border-color:var(--tc)}
+.pn a.nx{justify-content:flex-end;text-align:right}
+.pn .ph{width:64px;height:54px;flex:none}
+.pn small{display:block;color:var(--soft);font-size:13px}
+.pn b{font-family:"Young Serif",Georgia,serif;font-weight:400;font-size:20px;color:var(--tc)}
+@media(prefers-reduced-motion:reduce){.trow{transition:none}}
+@media(max-width:760px){.trow{grid-template-columns:96px minmax(0,1fr)}.trow .go{grid-column:2}.trow ul{columns:1}}
+@media(max-width:600px){.trow{grid-template-columns:minmax(0,1fr)}.trow svg{max-width:140px}.trow .go{grid-column:auto}.trow ul{display:none}.pn{grid-template-columns:minmax(0,1fr)}.pn a.nx{justify-content:flex-start;text-align:left;flex-direction:row-reverse}}
+/* 3D: perspectiva, volume e relevo */
+.hero h1{text-shadow:1px 1px 0 #1a24a0,2px 2px 0 #18219a,3px 3px 0 #161e92,4px 4px 0 #141b8a,5px 5px 0 #121882,6px 6px 0 #10157a,8px 12px 18px rgba(0,0,20,.45)}
+.stage{perspective:1400px;perspective-origin:50% 0%;padding-bottom:28px;position:relative}
+.stage::after{content:"";position:absolute;left:6%;right:6%;bottom:0;height:40px;border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,30,.55),transparent);z-index:-1}
+.cabinet{position:relative;transform-style:preserve-3d;transform:rotateX(var(--cx,12deg)) rotateY(var(--cy,0deg));transition:transform .5s cubic-bezier(.2,.8,.2,1);box-shadow:inset 0 0 0 4px #4a2f1d,0 26px 0 -2px #1a0f08,0 30px 40px rgba(0,0,20,.4)}
+.cabinet::before{content:"";position:absolute;left:0;right:0;top:0;height:60px;border-radius:18px 18px 0 0;background:linear-gradient(#7a5434,#4a2f1d);transform-origin:top;transform:rotateX(90deg)}
+.drawers{transform-style:preserve-3d}
+.drawer{transform-style:preserve-3d;box-shadow:inset 0 -6px 0 #d9c7a5,inset 0 2px 0 #fff,0 4px 0 #1a0f08;transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s}
+.drawer::before{content:"";position:absolute;left:4px;right:4px;top:0;height:46px;background:linear-gradient(#e9dcc2,#b99a6a);border-radius:6px 6px 0 0;transform-origin:top;transform:rotateX(90deg)}
+.drawer .ph{transform:translateZ(18px);transition:transform .35s}
+.drawer:hover,.drawer:focus-visible{transform:translateZ(46px) translateY(-6px)}
+.drawer:hover svg,.drawer:focus-visible svg{transform:translateZ(30px) scale(1.06)}
+.drawer:hover{box-shadow:inset 0 -6px 0 #d9c7a5,inset 0 2px 0 #fff,0 18px 24px rgba(0,0,0,.35)}
+.btn{box-shadow:0 5px 0 #b37f00,0 8px 14px rgba(0,0,0,.25);transform:translateY(0);transition:transform .12s,box-shadow .12s}
+.btn:active{transform:translateY(4px);box-shadow:0 1px 0 #b37f00,0 2px 4px rgba(0,0,0,.25)}
+.btn.ghost{box-shadow:0 4px 0 color-mix(in srgb,currentColor 35%,transparent)}
+.search{box-shadow:0 6px 0 #10157a,0 12px 24px rgba(0,0,30,.35)}
+.day .big{text-shadow:2px 2px 0 color-mix(in srgb,var(--tc) 70%,#000),4px 4px 0 color-mix(in srgb,var(--tc) 60%,#000),6px 6px 0 color-mix(in srgb,var(--tc) 50%,#000),8px 12px 16px rgba(0,0,0,.2)}
+.grid,.idx,.pn{perspective:1200px}
+.card{transform-style:preserve-3d;transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .25s ease-out,box-shadow .25s;box-shadow:0 8px 0 color-mix(in srgb,var(--tc) 45%,var(--line)),0 14px 28px rgba(10,12,40,.12)}
+.card .n{transform:translateZ(36px);text-shadow:2px 2px 0 color-mix(in srgb,var(--tc) 40%,transparent)}
+.card h3{transform:translateZ(22px)}
+.card:hover{box-shadow:0 8px 0 color-mix(in srgb,var(--tc) 45%,var(--line)),0 26px 40px rgba(10,12,40,.22)}
+.trow{transform-style:preserve-3d;transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .25s ease-out;box-shadow:0 7px 0 color-mix(in srgb,var(--tc) 45%,var(--line)),0 14px 26px rgba(10,12,40,.12)}
+.trow:hover{transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translateZ(10px)}
+.trow svg{transform:translateZ(30px);box-shadow:0 6px 0 #d9c7a5}
+.trow h3{transform:translateZ(18px)}
+.pn a{box-shadow:0 6px 0 color-mix(in srgb,var(--tc) 40%,var(--line));transition:transform .2s}
+.pn a:hover{transform:translateY(-3px)}
+.bigdrawer{perspective:900px;box-shadow:inset 0 0 0 4px #4a2f1d,0 18px 0 -2px #1a0f08,0 30px 40px rgba(0,0,20,.4)}
+.bigdrawer .drawer{animation:pull 1.1s cubic-bezier(.2,.8,.2,1) .15s both}
+.bigdrawer .drawer:hover{transform:translateZ(60px) rotateX(10deg)}
+@keyframes pull{from{transform:translateZ(0) rotateX(0)}to{transform:translateZ(60px) rotateX(10deg)}}
+.bigdrawer .ph{animation:float 5s ease-in-out 1.3s infinite alternate}
+@keyframes float{from{transform:translateZ(30px) translateY(0)}to{transform:translateZ(50px) translateY(-8px)}}
+@media(max-width:900px){.drawers{perspective:900px}.cabinet{--cx:6deg;box-shadow:inset 0 0 0 4px #4a2f1d,0 10px 0 -2px #1a0f08,0 16px 24px rgba(0,0,20,.35)}.cabinet::before{display:none}}
+@media(prefers-reduced-motion:reduce){.cabinet,.drawer,.drawer .ph,.card,.trow,.btn,.pn a{transition:none}.bigdrawer .drawer,.bigdrawer .ph{animation:none}}
+/* página inicial em uma tela, textos centralizados */
+body.is-home{height:100%;display:flex;flex-direction:column;overflow:hidden}
+body.is-home footer{display:none}
+#home{flex:1;min-height:0;display:flex}
+#home[hidden]{display:none}
+#home .hero{flex:1;min-height:0;display:flex;padding:clamp(10px,2.6vh,34px) max(5vw,16px)}
+.hin{width:100%;max-width:1240px;margin:auto;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(8px,2vh,20px);text-align:center}
+#home h1{font-size:clamp(26px,min(4.4vw,6.2vh),52px)}
+#home .lead{margin:0;font-size:clamp(15px,2vh,17px);max-width:60ch;color:#dfe3ff}
+#home .tools{flex-direction:row;align-items:center;justify-content:center;gap:12px;width:min(100%,640px)}
+.sbox{position:relative;flex:1}
+.sug{position:absolute;left:0;right:0;top:calc(100% + 10px);z-index:20;background:var(--card);color:var(--ink);border-radius:14px;box-shadow:0 18px 40px rgba(0,0,30,.4);max-height:min(46vh,360px);overflow-y:auto;text-align:left;padding:6px}
+.sug a{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border-radius:10px;text-decoration:none;min-height:44px}
+.sug a:hover,.sug a.on{background:color-mix(in srgb,var(--tc) 14%,transparent)}
+.sug i{flex:none;width:10px;height:10px;border-radius:50%;background:var(--tc);margin-top:7px}
+.sug b{display:block;font-weight:700}
+.sug small{color:var(--soft);font-size:13px}
+.sug .none{padding:12px;color:var(--soft)}
+#home .stage{width:100%;padding-bottom:clamp(14px,3vh,28px)}
+#home .drawer{padding:clamp(6px,1.2vh,10px) 6px clamp(8px,1.4vh,14px);gap:clamp(2px,.6vh,6px)}
+#home .drawer .ph{width:auto;height:var(--dh,clamp(40px,11vh,110px));max-width:100%}
+#home .drawer b{min-height:0;font-size:clamp(13px,1.7vh,14px)}
+#home .drawer::before{height:30px}
+.dayline{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;max-width:880px;color:#dfe3ff;font-size:15px}
+.dayline .lab{font-weight:800;color:var(--sun)}
+.dayline a{color:#fff;font-weight:700}
+.dayline button{min-height:36px;border-radius:999px;border:1.5px solid rgba(255,255,255,.5);background:transparent;color:#fff;padding:4px 14px;font-weight:700}
+.tp .head{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center;gap:20px}
+.tp .head>div:first-child{order:2}
+.tp .head p{margin-inline:auto}
+.tp .meta{justify-content:center}
+.tp .back{display:flex;width:max-content;margin-inline:auto}
+.tp .bigdrawer{width:min(100%,280px)}
+.tp .bigdrawer .ph{max-height:130px}
+.card{text-align:center;align-items:center}
+.card .no{position:static;margin-bottom:-4px}
+.card .row{width:100%;text-align:left}
+.sec .sh{justify-content:center;text-align:center;flex-direction:column;align-items:center}
+.sec .sh p{margin-inline:auto}
+@media(max-width:900px){#home .drawers{display:grid;overflow:visible;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}#home .drawer{flex:none}#home .drawer b{font-size:12.5px}}
+@media(max-width:600px){#home .drawers{gap:6px}#home .cabinet{padding:8px}#home .drawer small{display:none}#home .drawer b{font-size:12px;line-height:1.15}}
+[data-fit="1"] #home .lead{display:none}
+[data-fit="2"] #home .lead,[data-fit="2"] #home .drawer small,[data-fit="2"] .dayline .txt{display:none}
+[data-fit="3"] #home .lead,[data-fit="3"] #home .drawer small,[data-fit="3"] .dayline{display:none}
+[data-fit="4"] #home .lead,[data-fit="4"] #home .drawer small,[data-fit="4"] .dayline,[data-fit="4"] #home .drawer::after{display:none}
+[data-fit="4"] #home h1{font-size:24px}
+@media(max-width:600px){#home .tools{flex-direction:column;align-items:stretch}#home .btn{align-self:center}.dayline{font-size:14px}}
+
+
+.drawer .sm{display:none}
+@media(max-width:600px){#home .drawer .lg{display:none}#home .drawer .sm{display:inline}}
+.card .n,.card h3{transform:none}
+.card .no{margin-bottom:2px}
+/* fotos reais */
+.ph{display:block;object-fit:cover;background:#2a1a10}
+.drawer .ph{width:100%;height:auto;aspect-ratio:4/3;border-radius:6px;border:3px solid #fff;box-shadow:0 3px 0 #c9b48c,0 6px 10px rgba(0,0,0,.25)}
+#home .drawer .ph{width:100%;height:var(--dh,clamp(40px,11vh,110px))}
+.bigdrawer .ph{width:100%;height:auto;max-height:none;aspect-ratio:4/3}
+.tp .bigdrawer{width:min(100%,320px)}
+.tp .bigdrawer .ph{max-height:none}
+.pn .ph{width:72px;height:54px;border-radius:8px}
+.tp{position:relative;background-color:var(--field);background-size:cover;background-position:center}
+.cred{font-size:13px!important;color:#c9ceff!important;margin:14px auto 0!important;max-width:60ch}
+.cred a{color:#fff}
+.credits{grid-column:1/-1;font-size:13px;color:#b7bdf5;margin:0}
+.credits a{text-decoration:underline}
+.novo{align-self:center;font-size:12px;font-weight:800;padding:3px 10px;border-radius:999px;background:var(--sun);color:#1b1500;margin-bottom:2px}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="logo" href="#inicio"><svg viewBox="0 0 28 28" aria-hidden="true"><rect x="2" y="2" width="24" height="24" rx="4" fill="#ffc23d"/><rect x="6" y="7" width="16" height="6" rx="1.5" fill="#2a1a10"/><rect x="6" y="15" width="16" height="6" rx="1.5" fill="#2a1a10"/><rect x="12" y="9.5" width="4" height="1.4" rx=".7" fill="#ffc23d"/><rect x="12" y="17.5" width="4" height="1.4" rx=".7" fill="#ffc23d"/></svg><span>Gabinete de Curiosidades</span></a>
+  <nav class="scroll" id="nav" aria-label="Temas"></nav>
+</div></header>
+
+<div id="home">
+<section class="hero" id="inicio"><div class="hin">
+  <h1>Oito gavetas cheias de coisas que você não sabia</h1>
+  <p class="lead">Mistérios, bichos, estrelas, o seu corpo e as máquinas que pensam. Abra uma gaveta, busque um assunto ou deixe o acaso escolher.</p>
+  <div class="tools">
+    <div class="sbox"><label class="search" for="q"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg><input id="q" type="search" placeholder="Buscar: polvo, Lua, Voynich…" autocomplete="off" aria-controls="sug" aria-expanded="false"></label><div class="sug" id="sug" role="listbox" hidden></div></div>
+    <button class="btn" id="rand" type="button">Surpreenda-me</button>
+  </div>
+  <div class="stage" id="stage"><div class="cabinet" id="cab"><div class="drawers" id="drawers"></div></div></div>
+  <div class="dayline" id="dayBox"></div>
+</div></section>
+</div>
+<div id="page" hidden></div>
+
+<footer class="band"><div class="wrap">
+  <div><h3>Gabinete de Curiosidades</h3><p style="margin:0;max-width:46ch">Fatos curtos, conferidos e contados com cuidado. Onde a ciência ainda discute, a gente diz.</p></div>
+  <div><b style="color:#fff">Temas</b><ul id="footNav" style="margin-top:8px"></ul></div>
+  <div><b style="color:#fff">Explorar</b><ul style="margin-top:8px"><li><a href="#dia">Curiosidade do dia</a></li><li><a href="#favoritos">Seus favoritos</a></li><li><a href="#inicio">Página inicial</a></li></ul></div>
+  <p class="credits" id="credits"></p>
+  <p class="fine">Os números são estimativas publicadas por pesquisadores e podem ser revistos com novos estudos. Prioridade editorial dos temas: Mistérios, Animais e Universo, Corpo humano (muito alto); História antiga, Casos inexplicáveis, Tecnologia e IA (alto); Mente e comportamento (muito alto).</p>
+</div></footer>
+
+<script>
+{
+const ART={
+misterios:'<polygon points="60,14 104,86 16,86" fill="#f0c25a"/><polygon points="60,14 104,86 60,86" fill="#c98f1c"/><path d="M38 86 60 14 82 86" fill="none" stroke="#fff3c9" stroke-width="1.5" opacity=".6"/><path d="M28 66h64M22 76h76M35 55h50M42 44h36" stroke="#a87410" stroke-width="1.3" opacity=".5"/><ellipse cx="60" cy="50" rx="11" ry="7" fill="#fff"/><circle cx="60" cy="50" r="4.5" fill="#1f2bb8"/><ellipse cx="60" cy="90" rx="50" ry="4" fill="#000" opacity=".12"/>',
+animais:'<ellipse cx="60" cy="92" rx="34" ry="4" fill="#000" opacity=".12"/><g stroke="#1d4a2e" stroke-width="3" stroke-linecap="round" fill="none"><path d="M42 50 26 42M42 62 22 64M44 74 28 86M78 50 94 42M78 62 98 64M76 74 92 86M54 24 46 12M66 24 74 12"/></g><ellipse cx="60" cy="62" rx="22" ry="28" fill="#2e9e5b"/><path d="M60 34v56" stroke="#1d4a2e" stroke-width="2"/><ellipse cx="52" cy="56" rx="6" ry="12" fill="#7fd6a0" opacity=".7"/><circle cx="60" cy="30" r="10" fill="#1d4a2e"/><circle cx="56" cy="28" r="2" fill="#fff"/><circle cx="64" cy="28" r="2" fill="#fff"/>',
+universo:'<circle cx="18" cy="18" r="1.6" fill="#ffc23d"/><circle cx="100" cy="14" r="1.2" fill="#ffc23d"/><circle cx="104" cy="80" r="1.6" fill="#ffc23d"/><circle cx="14" cy="76" r="1.2" fill="#ffc23d"/><circle cx="60" cy="50" r="24" fill="#6a4fe0"/><path d="M36 50a24 24 0 0 0 48 0 24 18 0 0 1-48 0z" fill="#4a33b0"/><path d="M42 40h36M38 48h44M40 58h40" stroke="#a796ff" stroke-width="3" opacity=".6"/><ellipse cx="60" cy="52" rx="46" ry="10" fill="none" stroke="#e7a500" stroke-width="4" transform="rotate(-14 60 52)"/><path d="M36 50a24 24 0 0 1 48 0" fill="#6a4fe0" transform="rotate(-14 60 52)" opacity="0"/>',
+corpo:'<ellipse cx="60" cy="92" rx="30" ry="4" fill="#000" opacity=".12"/><path d="M60 88C30 66 20 52 20 38a18 18 0 0 1 40-6 18 18 0 0 1 40 6c0 14-10 28-40 50z" fill="#e0433a"/><path d="M60 88C76 76 100 56 100 38a18 18 0 0 0-30-13" fill="#b52b23"/><path d="M30 34a10 10 0 0 1 12-8" stroke="#ffb2aa" stroke-width="4" stroke-linecap="round" fill="none"/><path d="M50 20v-10M58 22V8M68 18l4-10" stroke="#8a1d18" stroke-width="5" stroke-linecap="round"/>',
+historia:'<ellipse cx="60" cy="94" rx="20" ry="3.5" fill="#000" opacity=".14"/><path d="M50 10h20v8c14 6 22 20 22 36 0 18-12 30-22 36H50C40 84 28 72 28 54c0-16 8-30 22-36z" fill="#c8693a"/><path d="M70 18c14 6 22 20 22 36 0 18-12 30-22 36" fill="#9e4c22"/><path d="M50 22c-10 6-16 18-16 30" stroke="#f2b28a" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M34 48h52M33 60h54" stroke="#2a1a10" stroke-width="3"/><path d="M40 54l5-4 5 4 5-4 5 4 5-4 5 4 5-4 5 4" stroke="#2a1a10" stroke-width="2" fill="none"/><path d="M50 22c-12-2-16 8-14 16M70 22c12-2 16 8 14 16" stroke="#9e4c22" stroke-width="4" fill="none"/><rect x="47" y="6" width="26" height="6" rx="2" fill="#9e4c22"/>',
+casos:'<ellipse cx="60" cy="94" rx="34" ry="4" fill="#000" opacity=".12"/><path d="M78 66 100 88" stroke="#2a1a10" stroke-width="10" stroke-linecap="round"/><circle cx="54" cy="46" r="32" fill="#0f8f8f"/><circle cx="54" cy="46" r="24" fill="#bff0ee"/><path d="M38 34a20 20 0 0 1 12-10" stroke="#fff" stroke-width="4" stroke-linecap="round" fill="none"/><path d="M46 40a8 8 0 1 1 12 7c-3 2-4 3-4 7" stroke="#0a5e5e" stroke-width="5" stroke-linecap="round" fill="none"/><circle cx="54" cy="62" r="3.2" fill="#0a5e5e"/>',
+mente:'<ellipse cx="60" cy="93" rx="32" ry="4" fill="#000" opacity=".12"/><path d="M44 90V74C30 68 24 56 26 42 28 22 44 10 64 10c20 0 34 14 34 32 0 6 4 11 6 15 1 2 0 4-3 4h-3v6c0 6-4 9-10 9h-6v14z" fill="#d6337a"/><path d="M98 42c0 6 4 11 6 15 1 2 0 4-3 4h-3v6c0 6-4 9-10 9h-6v14H66V60c18 0 32-8 32-18z" fill="#a8205c"/><path d="M34 34c4-12 16-18 28-17" stroke="#f59cc2" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M46 40c0-9 7-15 16-15 4-5 15-4 18 3 7 1 10 8 8 14 4 5 1 13-6 14-3 6-12 7-17 3-6 3-14 0-15-6-5-2-6-9-4-13z" fill="#ffd1e4"/><path d="M56 36c3-2 6 0 7 3M66 46c2-3 6-3 8 0M58 50c2 2 5 2 7 0M70 34c2-2 5-1 6 1" stroke="#d6337a" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M100 16l6-6M106 26h8M92 8l2-7" stroke="#ffc23d" stroke-width="3" stroke-linecap="round"/>',
+tecnologia:'<ellipse cx="60" cy="94" rx="36" ry="4" fill="#000" opacity=".12"/><g stroke="#8aa3b8" stroke-width="4" stroke-linecap="round"><path d="M42 14v10M54 14v10M66 14v10M78 14v10M42 76v10M54 76v10M66 76v10M78 76v10M24 32h10M24 44h10M24 56h10M24 68h10M86 32h10M86 44h10M86 56h10M86 68h10"/></g><rect x="32" y="22" width="56" height="56" rx="8" fill="#1e88e5"/><rect x="32" y="22" width="56" height="10" rx="5" fill="#64b5f6" opacity=".55"/><rect x="44" y="38" width="32" height="28" rx="4" fill="#0d47a1"/><text x="60" y="58" text-anchor="middle" font-family="Figtree,sans-serif" font-weight="800" font-size="15" fill="#fff">IA</text>'
+};
+const T=[
+{id:'misterios',c:'--c1',n:'Mistérios do mundo',p:'Muito alto',d:'Lugares, objetos e textos que desafiam explicação há séculos.',f:[
+['250 páginas','O livro que ninguém consegue ler','O Manuscrito Voynich, datado por carbono-14 entre 1404 e 1438, é escrito num alfabeto desconhecido e ilustrado com plantas que não correspondem a nenhuma espécie conhecida. Criptógrafos de guerra tentaram e falharam.','Universidade de Yale'],
+['~230 km','As pedras que viajaram até Stonehenge','As "pedras azuis" de Stonehenge vieram das colinas de Preseli, no País de Gales. Em 2024, análises mostraram que a Pedra do Altar veio ainda mais longe: do nordeste da Escócia, a mais de 700 km.','Nature, 2024'],
+['2.000 anos','Um computador grego no fundo do mar','O Mecanismo de Anticítera, achado num naufrágio em 1901, tem dezenas de engrenagens de bronze e previa eclipses e posições de planetas. Nada tão sofisticado aparece de novo antes dos relógios medievais.','Antikythera Mechanism Research Project'],
+['~1.000','Os moais têm corpo','As estátuas da Ilha de Páscoa que parecem só cabeças têm torsos enterrados por séculos de sedimentos. Escavações revelaram corpos de vários metros com gravuras nas costas.','Easter Island Statue Project'],
+['Só do alto','Desenhos gigantes no deserto de Nazca','No Peru, centenas de geoglifos feitos entre 500 a.C. e 500 d.C. só são reconhecíveis de cima. Com ajuda de IA, pesquisadores acharam mais de 300 novas figuras em 2024. Para que serviam ainda é debatido.','PNAS, 2024'],
+['3.000 pedras','As fileiras de pedra de Carnac','Na Bretanha, na França, mais de 3.000 menires foram alinhados em fileiras de quilômetros por volta de 4500 a.C. Ninguém sabe se eram calendário, templo ou marco de território.','Ministério da Cultura da França'],
+['15 toneladas','As esferas de pedra da Costa Rica','Centenas de esferas quase perfeitas, algumas com mais de 2 metros e 15 toneladas, foram esculpidas pela cultura Diquís entre 600 e 1500 d.C. Seu significado se perdeu.','UNESCO'],
+['242 sinais','O Disco de Festo','Um disco de argila de Creta, de cerca de 1700 a.C., tem 242 sinais carimbados em espiral dos dois lados. É talvez o primeiro texto "impresso" com carimbos, e ninguém o decifrou.','Museu de Heraklion'],
+['~26 objetos','A escrita perdida da Ilha de Páscoa','O rongorongo é um sistema de glifos gravados em madeira na Ilha de Páscoa. Restam cerca de duas dúzias de peças, espalhadas por museus, e nenhuma foi lida com segurança.','Science Advances, 2024'],
+['~85 m','Uma cidade inteira debaixo da terra','Derinkuyu, na Capadócia, desce cerca de 85 metros em vários andares escavados na rocha e abrigava milhares de pessoas. Foi redescoberta em 1963 por um morador que derrubou uma parede de casa.','Ministério da Cultura da Turquia'],
+['2.100 jarros','A planície dos jarros gigantes','No Laos, mais de 2.100 jarros de pedra, alguns com mais de 2 metros, foram talhados na Idade do Ferro e espalhados por colinas. Ossos achados por perto sugerem uso funerário, mas quem os fez e como eram usados ainda é debatido.','UNESCO','2026-12-05'],
+['~800 toneladas','As pedras colossais de Baalbek','No templo romano de Júpiter em Baalbek, no Líbano, três blocos de calcário de cerca de 800 toneladas cada foram encaixados na base. Em 2014, na pedreira ao lado, apareceu um bloco estimado em 1.650 toneladas. Como os romanos moviam essas pedras ainda é debatido.','Instituto Arqueológico Alemão, 2014','2026-12-06'],
+['1.600 anos','A coluna de ferro que não enferruja','A Coluna de Ferro de Délhi, na Índia, tem mais de 7 metros e cerca de 6 toneladas e foi forjada por volta do ano 400. Mesmo ao ar livre há séculos, quase não enferrujou. Estudos mostram que o ferro, rico em fósforo, forma uma película fina que o protege.','Current Science, 2002','2026-12-07']/*fim-misterios*/]},
+{id:'animais',c:'--c2',n:'Animais e insetos',p:'Muito alto',d:'Corpos estranhos, superpoderes reais e números de dar vertigem.',f:[
+['3 corações','O polvo tem sangue azul','Dois corações bombeiam sangue pelas brânquias e um pelo resto do corpo. O sangue é azul porque usa hemocianina, com cobre, para levar oxigênio, no lugar da hemoglobina com ferro.','Smithsonian Ocean'],
+['20 quatrilhões','Formigas: a conta que assusta','Um estudo de 2022 estimou cerca de 20 quatrilhões de formigas na Terra. Somadas, pesam mais que todas as aves e mamíferos selvagens juntos.','PNAS, 2022'],
+['Vácuo','O tardígrado sobreviveu ao espaço','Em 2007, tardígrados foram expostos ao vácuo e à radiação no espaço, na missão FOTON-M3. Muitos voltaram vivos e se reproduziram. Eles resistem secando quase por completo.','Current Biology, 2008'],
+['Volta no tempo','A água-viva que rejuvenesce','A Turritopsis dohrnii, quando estressada ou ferida, pode voltar ao estágio de pólipo e recomeçar o ciclo de vida. Por isso é chamada de "água-viva imortal", embora possa morrer comida ou doente.','PNAS, 2022'],
+['Cúbico','O cocô quadrado do vombate','O vombate, marsupial australiano, produz fezes em forma de cubo. As paredes do intestino têm faixas mais rígidas e mais elásticas que moldam as arestas. Ele usa os cubos para marcar território.','Soft Matter, 2021'],
+['Dança','Abelhas dão direções dançando','A operária volta à colmeia e faz a "dança do requebrado": o ângulo em relação à vertical indica a direção do alimento em relação ao Sol, e a duração indica a distância.','Karl von Frisch, Nobel 1973'],
+['80 km/h','O soco do camarão-louva-a-deus','Esse crustáceo dispara as patas dianteiras a mais de 80 km/h. O golpe é tão rápido que ferve a água em volta e forma bolhas que estouram com uma segunda pancada.','Nature, 2004'],
+['~400 anos','O tubarão que nasceu antes de Newton','Datação do cristalino dos olhos indicou que o tubarão-da-groenlândia pode viver cerca de 400 anos. É o vertebrado mais longevo conhecido.','Science, 2016'],
+['Rancor','Corvos lembram do seu rosto','Pesquisadores que capturaram corvos usando máscaras foram atacados anos depois por aves que nem estavam lá: os corvos aprendem rostos perigosos e ensinam aos outros.','Universidade de Washington'],
+['30 m','O maior animal que já existiu','A baleia-azul chega a 30 metros e mais de 150 toneladas, mais que qualquer dinossauro conhecido. Seu coração pesa perto de 180 quilos.','NOAA'],
+['Regenera','O axolote refaz o próprio corpo','Essa salamandra do México regenera patas, cauda, partes do coração e até da medula espinhal, sem cicatriz. Seu genoma, sequenciado em 2018, tem cerca de 32 bilhões de pares de bases, uns 10 vezes o humano.','Nature, 2018','2026-12-05'],
+['Brilho UV','O ornitorrinco brilha no escuro','Sob luz ultravioleta, o pelo do ornitorrinco brilha em tons de verde e azul, descobriram cientistas em 2020. O bicho já era estranho: bota ovos, caça sentindo campos elétricos com o bico e o macho tem um esporão venenoso. Para que serve o brilho ainda não se sabe.','Mammalia, 2020','2026-12-06'],
+['~70.000 km','A ave que vive num verão sem fim','A andorinha-do-ártico voa do Ártico até a Antártida e volta todo ano, acompanhando o verão. Geolocalizadores mostraram uma média de cerca de 70.900 km por ano. Ao longo de uma vida de 30 anos, isso dá umas três idas e voltas até a Lua.','PNAS, 2010','2026-12-07']/*fim-animais*/]},
+{id:'universo',c:'--c3',n:'Universo e espaço',p:'Muito alto',d:'Escalas que não cabem na cabeça, contadas em números que cabem.',f:[
+['243 dias','Em Vênus, o dia dura mais que o ano','Vênus leva 243 dias terrestres para girar uma vez em torno de si mesma e só 225 para dar a volta no Sol. E ainda gira ao contrário: lá o Sol nasce no oeste.','NASA'],
+['8 min 20 s','Você vê o Sol do passado','A luz do Sol leva cerca de 8 minutos e 20 segundos para chegar à Terra. Se ele apagasse agora, continuaríamos vendo-o brilhar por esse tempo.','NASA'],
+['1 bilhão t','Uma colher de estrela de nêutrons','Estrelas de nêutrons concentram mais massa que o Sol numa esfera de uns 20 km. Uma colher de chá do material pesaria cerca de um bilhão de toneladas na Terra.','NASA Goddard'],
+['Milhões de anos','As pegadas na Lua continuam lá','Sem vento nem chuva, as marcas deixadas pelos astronautas da Apollo podem durar milhões de anos. O que as apaga, lentamente, é a chuva de micrometeoritos.','NASA'],
+['10²²','Mais estrelas que grãos de areia','O universo observável tem, por estimativa, entre 10²² e 10²⁴ estrelas, mais que os grãos de areia de todas as praias da Terra somados.','ESA'],
+['~22 km','O maior vulcão do Sistema Solar','O Olympus Mons, em Marte, sobe cerca de 22 km acima da planície ao redor, mais que o dobro do Everest. A base caberia no estado do Rio Grande do Sul.','NASA'],
+['16 por dia','Astronautas veem 16 nasceres do Sol','A Estação Espacial Internacional dá uma volta na Terra a cada 90 minutos, a uns 28 mil km/h. A tripulação vê o Sol nascer e se pôr 16 vezes por dia.','NASA'],
+['0,69 g/cm³','Saturno boiaria','Saturno é menos denso que a água. Numa banheira grande o bastante, o planeta flutuaria.','NASA'],
+['1 dia-luz','A nave mais distante','A Voyager 1, lançada em 1977, chega a cerca de um dia-luz da Terra perto do fim de 2026: um comando enviado leva quase 24 horas para chegar.','NASA JPL'],
+['50%','Andrômeda talvez nem bata em nós','Por décadas se disse que a Via Láctea colidiria com Andrômeda em 4 a 5 bilhões de anos. Um estudo de 2025 com dados do Gaia e do Hubble calculou cerca de 50% de chance nos próximos 10 bilhões.','Nature Astronomy, 2025'],
+['2.000 km/h','Os ventos mais rápidos do Sistema Solar','Netuno, o planeta mais distante do Sol, tem ventos que passam de 2.000 km/h, mais rápidos que o som na Terra. A sonda Voyager 2 mediu esses ventos ao passar por lá em 1989.','NASA','2026-12-05'],
+['3,8 cm/ano','A Lua está fugindo de nós','Espelhos deixados pelas missões Apollo permitem medir a distância até a Lua com laser. As medições mostram que ela se afasta cerca de 3,8 cm por ano, empurrada pelas marés que ela mesma provoca na Terra. Em troca, nossos dias ficam um pouquinho mais longos.','NASA','2026-12-06'],
+['Azul','Em Marte, o pôr do sol é azul','Fotos dos jipes-robôs da NASA mostram que, em Marte, o céu em volta do Sol fica azulado no fim da tarde. A poeira fina do ar marciano espalha a luz azul na mesma direção em que o Sol está, o contrário do que acontece na Terra.','NASA','2026-12-07']/*fim-universo*/]},
+{id:'corpo',c:'--c4',n:'Corpo humano',p:'Muito alto',d:'A máquina que você usa todo dia e quase não conhece.',f:[
+['3 mm','O menor osso fica no ouvido','O estribo, no ouvido médio, tem cerca de 3 milímetros. Ele transmite as vibrações do som para o ouvido interno junto com o martelo e a bigorna.','Britannica'],
+['20%','O cérebro é um comilão','Com cerca de 2% do peso do corpo, o cérebro consome perto de 20% da energia que gastamos em repouso.','PNAS, 2002'],
+['2 metros','O DNA de uma célula, esticado','Se o DNA de uma única célula fosse desenrolado, teria cerca de 2 metros. Ele cabe num núcleo de poucos milésimos de milímetro graças a proteínas que o enrolam como carretéis.','NIH'],
+['1 : 1','Metade de "você" é bactéria','Por muito tempo se disse que havia 10 bactérias para cada célula humana. A conta revista em 2016 é de cerca de 1 para 1: uns 38 trilhões de bactérias e 30 trilhões de células.','PLoS Biology, 2016'],
+['Brilho','Seu corpo emite luz','O corpo emite uma luz visível mil vezes mais fraca do que o olho consegue perceber. Câmeras ultrassensíveis no Japão mostraram que ela varia ao longo do dia, mais forte à tarde.','PLoS ONE, 2009'],
+['~1 cm','Você é mais alto de manhã','Ao longo do dia, os discos entre as vértebras se comprimem. À noite, deitado, eles se reidratam: por isso medimos cerca de 1 cm a mais ao acordar.','Spine'],
+['Únicas','Nem gêmeos idênticos têm a mesma digital','As impressões digitais se formam no útero e dependem da posição e da pressão do líquido amniótico. Gêmeos com o mesmo DNA têm digitais diferentes.','NIH'],
+['~300 ossos','Bebês têm mais ossos que adultos','Um recém-nascido tem cerca de 300 ossos e cartilagens. Muitos se fundem com o crescimento, como os do crânio, até restarem 206 no adulto.','Cleveland Clinic'],
+['~1 milhão','As cores que o olho distingue','Com três tipos de cone na retina, o olho humano consegue distinguir algo em torno de um milhão de tons diferentes.','Estimativa científica'],
+['pH 1,5','Um ácido que dissolveria metal','O ácido do estômago tem pH entre 1,5 e 3,5. A parede não é digerida porque produz muco protetor e as células do revestimento se renovam a cada poucos dias.','NIH'],
+['0 vasos','A córnea respira direto do ar','A córnea, a camada transparente na frente do olho, não tem vasos sanguíneos, e é isso que a deixa clara. Ela recebe oxigênio dissolvido do ar através da lágrima.','American Academy of Ophthalmology','2026-12-05'],
+['2/3','O órgão que volta a crescer','O fígado é o único órgão interno capaz de se regenerar de verdade. Mesmo após a retirada de até dois terços dele, o que sobra cresce até quase o tamanho original em poucos meses. É isso que permite transplantes com doadores vivos.','Cleveland Clinic','2026-12-06'],
+['2º cérebro','O intestino tem cérebro próprio','O intestino tem sua própria rede de neurônios, o sistema nervoso entérico, com mais de 100 milhões de células nervosas. Ela comanda a digestão sozinha, sem depender de ordens do cérebro, e troca sinais com ele o tempo todo.','Johns Hopkins Medicine','2026-12-07']/*fim-corpo*/]},
+{id:'historia',c:'--c5',n:'História antiga',p:'Alto',d:'O passado é mais estranho e mais próximo do que parece.',f:[
+['2.500 anos','Cleópatra e a Lua','Cleópatra viveu mais perto da chegada do homem à Lua (1969) do que da construção da Grande Pirâmide de Gizé, erguida por volta de 2560 a.C.','Cronologia'],
+['~4.000 anos','Mamutes viram as pirâmides','Os últimos mamutes viveram na Ilha de Wrangel, no Ártico, até cerca de 4.000 anos atrás, quando as pirâmides de Gizé já existiam havia séculos.','Current Biology, 2024'],
+['~11.500 anos','Um templo mais velho que a agricultura','Göbekli Tepe, na Turquia, tem pilares esculpidos com animais erguidos por caçadores-coletores por volta de 9500 a.C., uns seis mil anos antes de Stonehenge.','Instituto Arqueológico Alemão'],
+['Autorreparo','O concreto romano se conserta sozinho','Pedaços de cal no concreto romano reagem com a água que entra pelas rachaduras e formam carbonato de cálcio, fechando as fissuras. Por isso portos romanos estão de pé até hoje.','Science Advances, 2023'],
+['Séculos','A Biblioteca de Alexandria não sumiu num incêndio','A ideia de um único grande incêndio é mito. A biblioteca decaiu aos poucos, com cortes de verba, expulsão de estudiosos e guerras ao longo de séculos.','Historiografia'],
+['Salário','As pirâmides não foram feitas por escravos','Tumbas de trabalhadores achadas ao lado de Gizé mostram equipes organizadas, alimentadas com pão, cerveja e carne, e enterradas com honra perto dos reis.','Zahi Hawass, escavações de Gizé'],
+['859 d.C.','A universidade mais antiga ainda aberta','A Al-Qarawiyyin, em Fez, no Marrocos, foi fundada por Fátima al-Fihri em 859 e funciona até hoje, segundo a UNESCO e o Guinness.','UNESCO'],
+['Imposto','Roma cobrava pela urina','Lavanderias romanas usavam urina para limpar roupas por causa da amônia. O imperador Vespasiano taxou a coleta e, criticado, respondeu que "dinheiro não tem cheiro".','Suetônio'],
+['Do céu','A adaga de Tutancâmon veio do espaço','Análises de 2016 mostraram que a lâmina de ferro enterrada com Tutancâmon tem a composição de um meteorito, numa época em que quase não se fundia ferro no Egito.','Meteoritics & Planetary Science, 2016'],
+['~1750 a.C.','A reclamação de cliente mais antiga','Uma tabuinha de argila da Mesopotâmia guarda a queixa de Nanni contra o mercador Ea-nasir, que vendeu cobre ruim. Está no Museu Britânico.','Museu Britânico'],
+['61 tatuagens','O homem do gelo tatuado','Ötzi, achado nos Alpes em 1991, viveu há cerca de 5.300 anos e tem 61 tatuagens feitas com fuligem. Levava um machado de cobre e morreu com uma ponta de flecha cravada no ombro.','Museu Arqueológico do Tirol do Sul','2026-12-05'],
+['~4.500 anos','O diário de quem ergueu a pirâmide','Em 2013, arqueólogos acharam em Wadi al-Jarf, no Egito, os papiros escritos mais antigos que se conhecem. Um deles é o diário de Merer, inspetor que levava blocos de calcário pelo Nilo até Gizé para revestir a Grande Pirâmide de Quéops.','Pierre Tallet, escavações de Wadi al-Jarf','2026-12-06'],
+['~8.000','O exército enterrado com o imperador','Em 1974, camponeses que cavavam um poço perto de Xi’an, na China, acharam o Exército de Terracota do primeiro imperador, Qin Shi Huang, morto em 210 a.C. Estima-se que sejam cerca de 8.000 soldados em tamanho real, com rostos e penteados variados.','UNESCO','2026-12-07']/*fim-historia*/]},
+{id:'casos',c:'--c6',n:'Casos inexplicáveis',p:'Alto',d:'Histórias reais sem final fechado. Quando há explicação provável, contamos.',f:[
+['72 s','O sinal "Wow!"','Em 1977, o radiotelescópio Big Ear, nos EUA, captou um sinal de rádio forte vindo de Sagitário. O astrônomo escreveu "Wow!" na impressão. Ele nunca se repetiu.','Ohio State University'],
+['9 mortos','O Passo Dyatlov','Em 1959, nove esquiadores morreram nos Urais após cortar a barraca por dentro e fugir na neve. Um estudo de 2021 aponta uma avalanche de placa, mas parte das pistas segue sem consenso.','Communications Earth & Environment, 2021'],
+['1872','O navio sem ninguém','O Mary Celeste foi achado navegando no Atlântico sem tripulação, com carga e mantimentos intactos e o bote salva-vidas faltando. Ninguém a bordo jamais foi encontrado.','Smithsonian'],
+['74 anos','O homem de Somerton','Um homem achado morto numa praia australiana em 1948 tinha no bolso um papel com "Tamám Shud". Em 2022, DNA o identificou como Carl Webb, mas como e por que morreu segue sem resposta.','Universidade de Adelaide'],
+['~2%','O zumbido de Taos','Em Taos, no Novo México, cerca de 2% dos moradores relatam ouvir um zumbido grave e constante. Uma investigação nos anos 1990 não achou a fonte.','Journal of Low Frequency Noise, 1995'],
+['Desde 1981','As luzes de Hessdalen','Num vale da Noruega, luzes brilhantes flutuam e somem há décadas. Um posto de observação mede o fenômeno desde 1983, e a causa ainda é discutida.','Projeto Hessdalen'],
+['239 pessoas','O voo MH370','Em 2014, um Boeing 777 da Malaysia Airlines sumiu dos radares a caminho de Pequim. Destroços chegaram à costa da África, mas o avião nunca foi achado.','Investigação oficial da Malásia'],
+['CROATOAN','A colônia que sumiu','Em 1590, o governador da colônia de Roanoke voltou da Inglaterra e não encontrou ninguém. Só a palavra "CROATOAN", entalhada num poste. O destino dos 115 colonos é incerto.','National Park Service'],
+['3 faroleiros','O farol das Ilhas Flannan','Em dezembro de 1900, os três faroleiros de uma ilha remota da Escócia desapareceram. A mesa estava posta e um casaco ficou para trás. A hipótese mais aceita é uma onda gigante.','Northern Lighthouse Board'],
+['1828','Kaspar Hauser','Um jovem apareceu em Nuremberg dizendo ter vivido preso num porão escuro. Morreu esfaqueado em 1833. Testes de DNA de 2024 descartaram a lenda de que seria um príncipe.','iScience, 2024'],
+['80 milhões','A explosão sem cratera de Tunguska','Em 1908, uma explosão na Sibéria derrubou cerca de 80 milhões de árvores em mais de 2.000 km², mas nenhuma cratera foi achada. A explicação mais aceita é um asteroide ou cometa que explodiu no ar.','NASA','2026-12-05'],
+['1518','A epidemia de dança de Estrasburgo','Em julho de 1518, uma mulher começou a dançar numa rua de Estrasburgo e não parou por dias. Em poucas semanas, dezenas de pessoas dançavam sem conseguir parar. A causa ainda é debatida, e a hipótese mais citada é uma doença psicogênica em massa.','The Lancet, 2009','2026-12-06'],
+['1997','O Bloop, o som do fundo do mar','Em 1997, hidrofones da NOAA no Pacífico captaram um som grave e fortíssimo, registrado por sensores a mais de 5.000 km de distância entre si. Chegou a ser atribuído a um monstro marinho, mas a NOAA concluiu que veio provavelmente de um enorme bloco de gelo rachando na Antártida.','NOAA','2026-12-07']/*fim-casos*/]},
+{id:'tecnologia',c:'--c7',n:'Tecnologia e IA',p:'Alto',d:'De mariposas em relés a máquinas que conversam.',f:[
+['1947','O primeiro "bug" era um inseto','Operadores do computador Harvard Mark II acharam uma mariposa presa num relé e a colaram no diário de bordo com a nota "primeiro caso real de bug encontrado".','Smithsonian'],
+['4 KB','A Apollo foi à Lua com menos memória que um e-mail','O computador de bordo da Apollo tinha cerca de 4 KB de memória de trabalho e 72 KB de memória fixa, tecida à mão com fios passando por pequenos anéis.','MIT / NASA'],
+['1956','O nome "inteligência artificial"','O termo foi proposto por John McCarthy para um encontro de verão no Dartmouth College, em 1956, que reuniu os pioneiros da área.','Dartmouth'],
+['1966','O primeiro chatbot comoveu as pessoas','ELIZA, criado por Joseph Weizenbaum no MIT, imitava um terapeuta com regras simples. Até a secretária dele pediu para ficar a sós com o programa.','MIT'],
+['Jogada 37','A jogada que ninguém faria','Em 2016, o AlphaGo venceu Lee Sedol por 4 a 1 no Go. A 37ª jogada da segunda partida pareceu um erro aos comentaristas e se revelou decisiva.','DeepMind'],
+['1991','A primeira webcam vigiava um café','Em Cambridge, pesquisadores apontaram uma câmera para a cafeteira do laboratório para não andar à toa até ela vazia. Em 1993 a imagem foi para a web.','Universidade de Cambridge'],
+['1992','O primeiro SMS','A primeira mensagem de texto foi enviada de um computador para um celular em dezembro de 1992 e dizia "Merry Christmas".','Vodafone'],
+['~1 tonelada','O primeiro disco rígido','O IBM 350, de 1956, guardava cerca de 3,75 MB em 50 discos e pesava perto de uma tonelada. Era alugado, não vendido.','IBM'],
+['1950','O teste de Turing','Alan Turing propôs o "jogo da imitação": se uma pessoa conversando por texto não distingue a máquina de um humano, a máquina pensa? A pergunta guia a IA até hoje.','Mind, 1950'],
+['208 bilhões','Transistores num chip de IA','O chip Blackwell da Nvidia, de 2024, reúne 208 bilhões de transistores. O primeiro microprocessador, o Intel 4004 de 1971, tinha 2.300.','Nvidia / Intel'],
+['1º site','O primeiro site da web ainda existe','Tim Berners-Lee pôs no ar o primeiro site no CERN, entre 1990 e 1991, explicando o próprio projeto World Wide Web. Uma versão restaurada pode ser visitada até hoje em info.cern.ch.','CERN','2026-12-05'],
+['1843','O primeiro programa veio antes do computador','Em 1843, Ada Lovelace publicou notas sobre a Máquina Analítica de Charles Babbage com um algoritmo para calcular os números de Bernoulli, considerado o primeiro programa de computador. A máquina nunca chegou a ser construída.','Science Museum, Londres','2026-12-06'],
+['@','Por que o e-mail usa arroba','Em 1971, o engenheiro Ray Tomlinson enviou o primeiro e-mail entre computadores diferentes, na rede ARPANET, e escolheu o @ para separar o nome do usuário do nome da máquina. Ele contou que a mensagem de teste era algo como QWERTYUIOP e que não lembrava o texto exato.','BBN Technologies','2026-12-07']/*fim-tecnologia*/]},
+{id:'mente',c:'--c8',n:'Mente e comportamento',p:'Muito alto',d:'Os truques, atalhos e falhas do cérebro que fazem de nós humanos.',f:[
+['~150','O limite de amigos do cérebro','O antropólogo Robin Dunbar propôs que conseguimos manter cerca de 150 relações estáveis, um número ligado ao tamanho do neocórtex. Aldeias, unidades militares e empresas tendem a se dividir perto dele.','Robin Dunbar, 1992'],
+['Metade','O gorila que ninguém viu','Num experimento famoso, pessoas contavam passes de basquete num vídeo. Cerca de metade não percebeu alguém fantasiado de gorila atravessando a cena e batendo no peito.','Simons e Chabris, 1999'],
+['~25%','Lembranças que nunca aconteceram','A psicóloga Elizabeth Loftus convenceu cerca de um quarto dos participantes de que tinham se perdido num shopping na infância. Muitos chegaram a descrever detalhes do episódio inventado.','Loftus e Pickrell, 1995'],
+['Impossível','Ninguém consegue fazer cócegas em si mesmo','O cerebelo prevê a sensação do próprio movimento e a "desliga". Por isso a mesma carícia faz cócegas quando vem de outra pessoa, mas não quando vem da sua mão.','Blakemore e colegas, 2000'],
+['30 vezes','Rimos para os outros, não para piadas','O neurocientista Robert Provine observou que rimos cerca de 30 vezes mais em companhia do que sozinhos, e a maior parte das risadas vem depois de frases banais, não de piadas.','Robert Provine, 2000'],
+['Contagioso','Ler sobre bocejo dá bocejo','Ver, ouvir ou até ler sobre um bocejo faz muita gente bocejar. O efeito é mais forte entre pessoas próximas, como familiares e amigos, do que entre estranhos.','PLoS ONE, 2011'],
+['Rostos','Vemos rostos em tomadas e nuvens','A pareidolia faz o cérebro achar rostos em objetos. A região que reconhece faces reage a eles em menos de um quinto de segundo, e um estudo de 2022 mostrou que tendemos a vê-los como masculinos.','PNAS, 2022'],
+['Toda hora','Depois de aprender uma palavra, ela aparece em todo lugar','A ilusão de frequência, ou efeito Baader-Meinhof, junta atenção seletiva e viés de confirmação: o mundo não mudou, foi você que passou a notar. O nome técnico é de 2005.','Arnold Zwicky, 2005'],
+['Confiança','Quem sabe menos acha que sabe mais','No efeito Dunning-Kruger, quem teve pior desempenho em testes de lógica e gramática se avaliou muito acima da média. Hoje se discute quanto disso é efeito estatístico.','Kruger e Dunning, 1999'],
+['24 sabores','Escolhas demais paralisam','Numa banca com 24 geleias, 3% dos visitantes compraram; com 6 opções, 30%. O estudo criou a ideia do "paradoxo da escolha", embora repetições posteriores tenham achado efeitos menores.','Iyengar e Lepper, 2000'],
+['Ba + Ga','Ouvimos também com os olhos','No efeito McGurk, quem ouve a sílaba ba enquanto vê lábios dizendo ga costuma perceber da. O cérebro mistura visão e audição, e o efeito persiste mesmo quando a pessoa sabe do truque.','Nature, 1976','2026-12-05'],
+['Efeito Stroop','Seu cérebro não consegue não ler','Diga a cor da tinta da palavra VERMELHO escrita em azul: quase todo mundo demora mais e erra mais. O efeito Stroop mostra que a leitura é tão automática que o cérebro não consegue ignorar a palavra, mesmo quando ela atrapalha.','Journal of Experimental Psychology, 1935','2026-12-06'],
+['7 ± 2','Quantas coisas cabem na memória','Em 1956, o psicólogo George Miller propôs que guardamos de cabeça cerca de 7 itens por vez, com variação de 2 para mais ou para menos. Estudos posteriores sugerem que o limite real é menor, perto de 4 blocos de informação, e o número exato ainda é discutido.','Psychological Review, 1956','2026-12-07']/*fim-mente*/]}
+];
+const SH={misterios:'Mistérios',animais:'Animais',universo:'Universo',corpo:'Corpo humano',historia:'História',casos:'Inexplicáveis',tecnologia:'Tecnologia e IA',mente:'Mente'};
+const pad=n=>String(n).padStart(2,'0'),ymd=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+const TODAY=ymd(new Date()),NEWSINCE=ymd(new Date(Date.now()-2*864e5));
+const ALL=[];T.forEach(t=>t.f.forEach((f,i)=>ALL.push({t,i,k:t.id+'-'+i,n:f[0],h:f[1],x:f[2],s:f[3],d:f[4]||''})));
+const byNew=(a,b)=>(b.d||'').localeCompare(a.d||'')||a.i-b.i;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const IMG={"misterios": "images/misterios.jpg", "animais": "images/animais.jpg", "universo": "images/universo.jpg", "corpo": "images/corpo.jpg", "historia": "images/historia.jpg", "casos": "images/casos.jpg", "tecnologia": "images/tecnologia.jpg", "mente": "images/mente.jpg"};
+const CRED={"misterios": ["Stonehenge, Inglaterra", "Sumit Surai", "CC BY-SA 4.0", "Stonehenge_from_the_north.jpg"], "animais": ["Polvo-comum (Octopus vulgaris)", "H. Zell", "CC BY-SA 3.0", "Octopus_vulgaris_03.jpg"], "universo": ["Saturno visto pela sonda Cassini", "NASA / JPL / Space Science Institute", "domínio público", "Saturn_during_Equinox.jpg"], "corpo": ["Íris do olho humano", "Kamil Saitov", "CC BY 4.0", "Human_eye_iris_1.jpg"], "historia": ["Esfinge e Pirâmide de Quéops, Gizé", "kallerna", "CC BY-SA 4.0", "Great_Sphinx_of_Giza_and_Pyramid_of_Cheops.jpg"], "casos": ["O Mary Celeste, então chamado Amazon, em 1861", "autor desconhecido", "domínio público", "Mary_Celeste_as_Amazon_in_1861.jpg"], "tecnologia": ["Desenho do chip Intel 4004 (recorte)", "Wolfgang Stief", "CC0", "Intel_4004_Chip_Layout_(29983532570).jpg"], "mente": ["Cérebro humano conservado em frasco", "Gaetan Lee", "CC BY 2.0", "Human_brain_in_a_vat.jpg"]};
+const svg=id=>`<img class="ph" src="${IMG[id]}" alt="${CRED[id][0]}" loading="lazy" decoding="async">`;
+const credit=id=>{const c=CRED[id];return `Foto: ${c[0]}. ${c[1]}, ${c[2]}, via <a href="https://commons.wikimedia.org/wiki/File:${encodeURIComponent(c[3])}">Wikimedia Commons</a>. Redimensionada.`};
+const heart='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21C5 15.5 2 12.5 2 8.5A5 5 0 0 1 12 6a5 5 0 0 1 10 2.5c0 4-3 7-10 12.5z"/></svg>';
+let favs=[];try{favs=JSON.parse(localStorage.getItem('cur-favs')||'[]')}catch(e){}
+const saveF=()=>{try{localStorage.setItem('cur-favs',JSON.stringify(favs))}catch(e){}};
+let q='',cur='';
+const $=id=>document.getElementById(id);
+$('nav').innerHTML=T.map(t=>`<a href="#${t.id}" data-t="${t.id}">${SH[t.id]}</a>`).join('')+'<a href="#favoritos">Favoritos</a>';
+$('footNav').innerHTML=T.map(t=>`<li><a href="#${t.id}">${t.n}</a></li>`).join('');
+$('drawers').innerHTML=T.map(t=>`<a class="drawer" href="#${t.id}" data-t="${t.id}">${svg(t.id)}<b><span class="lg">${t.n}</span><span class="sm">${SH[t.id]}</span></b><small>${t.f.length} curiosidades</small></a>`).join('');
+const card=(a,num)=>`<article class="card" id="f-${a.k}" style="--tc:var(${a.t.c})">${a.d&&a.d>=NEWSINCE?'<span class="novo">Novo</span>':''}<div class="n">${esc(a.n)}</div><h3>${esc(a.h)}</h3><p>${esc(a.x)}</p><div class="row"><span class="src">Fonte: ${esc(a.s)}</span><button class="fav" type="button" data-k="${a.k}" aria-pressed="${favs.includes(a.k)}" aria-label="Favoritar: ${esc(a.h)}">${heart}</button></div></article>`;
+const norm=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+let sel=-1;
+function sug(){
+  const nq=norm(q.trim()),box=$('sug');
+  if(!nq){box.hidden=true;$('q').setAttribute('aria-expanded','false');return}
+  const m=ALL.filter(a=>norm(a.h+' '+a.x+' '+a.n+' '+a.t.n).includes(nq));
+  sel=-1;
+  box.innerHTML=m.length?m.map(a=>`<a role="option" href="#${a.t.id}" data-k="${a.k}" style="--tc:var(${a.t.c})"><i></i><span><b>${esc(a.h)}</b><small>${a.t.n} · ${esc(a.n)}</small></span></a>`).join(''):`<div class="none">Nada encontrado para "${esc(q)}".</div>`;
+  box.hidden=false;$('q').setAttribute('aria-expanded','true');
+}
+function renderFavPage(){
+  const fs=ALL.filter(a=>favs.includes(a.k));
+  document.title='Favoritos · Gabinete de Curiosidades';
+  $('page').style.setProperty('--tc','var(--c4)');
+  $('page').innerHTML=`<section class="hero band tp"><div class="wrap"><a class="back" href="#inicio">← Voltar ao gabinete</a><div class="head"><div><h1>Seus favoritos</h1><p>Toque no coração de qualquer curiosidade para guardá-la aqui. Fica salvo só neste navegador.</p><div class="meta"><span class="pill">${fs.length} ${fs.length===1?'guardada':'guardadas'}</span></div></div></div></div></section>
+  <section class="band sec"><div class="wrap">${fs.length?`<div class="grid">${fs.map(a=>card(a)).join('')}</div>`:'<p class="empty" style="text-align:center">Nenhum favorito ainda. Abra uma gaveta e toque no coração de um cartão.</p>'}</div></section>`;
+}
+function renderPage(t){
+  const k=T.indexOf(t),pv=T[(k+T.length-1)%T.length],nx=T[(k+1)%T.length];
+  document.title=t.n+' · Gabinete de Curiosidades';
+  $('page').style.setProperty('--tc',`var(${t.c})`);
+  $('page').innerHTML=`<section class="hero band tp" style="background-image:linear-gradient(rgba(14,18,90,.62),rgba(14,18,90,.88)),url('${IMG[t.id]}')"><div class="wrap"><a class="back" href="#inicio">← Voltar ao gabinete</a><div class="head"><div><h1>${t.n}</h1><p>${t.d}</p><div class="meta"><span class="pill">${t.f.length} curiosidades</span><span class="pill">Potencial editorial: ${t.p}</span></div><p class="cred">${credit(t.id)}</p></div><div class="bigdrawer"><div class="drawer">${svg(t.id)}<b>Gaveta ${k+1} de ${T.length}</b></div></div></div></div></section>
+  <section class="band sec"><div class="wrap"><div class="grid">${ALL.filter(a=>a.t===t).sort(byNew).map(a=>card(a)).join('')}</div></div></section>
+  <section class="band"><div class="wrap pn"><a href="#${pv.id}" style="--tc:var(${pv.c})">${svg(pv.id)}<span><small>Gaveta anterior</small><b>${pv.n}</b></span></a><a class="nx" href="#${nx.id}" style="--tc:var(${nx.c})"><span><small>Próxima gaveta</small><b>${nx.n}</b></span>${svg(nx.id)}</a></div></section>`;
+}
+function day(a,label){
+  $('dayBox').innerHTML=`<span class="lab">${label}:</span><a href="#${a.t.id}" data-k="${a.k}">${esc(a.h)}</a><span class="txt">(${a.t.n})</span><button type="button" id="next">Outra</button>`;
+  $('next').onclick=()=>day(ALL[(ALL.indexOf(a)+1+Math.floor(Math.random()*(ALL.length-1)))%ALL.length],'Sorteada');
+}
+const d=new Date(),seed=d.getFullYear()*372+d.getMonth()*31+d.getDate();
+{const fresh=ALL.filter(a=>a.d===TODAY);fresh.length?day(fresh[seed%fresh.length],'Novidade de hoje'):day(ALL[seed%ALL.length],'Curiosidade do dia')}
+let pending='';
+function route(){
+  const h=location.hash.slice(1),t=T.find(x=>x.id===h),fv=h==='favoritos';
+  document.querySelectorAll('#nav a').forEach(a=>a.setAttribute('aria-current',(!!t&&a.dataset.t===h)||(fv&&a.getAttribute('href')==='#favoritos')));
+  if(t||fv){
+    document.body.classList.remove('is-home');
+    $('home').hidden=true;$('page').hidden=false;
+    if(fv){renderFavPage();cur=''}else if(cur!==h){renderPage(t);cur=h}
+    window.scrollTo(0,0);
+    if(pending){const el=$('f-'+pending);pending='';if(el){el.scrollIntoView({block:'center'});el.classList.remove('flash');void el.offsetWidth;el.classList.add('flash')}}
+  }else{
+    document.body.classList.add('is-home');
+    $('page').hidden=true;$('home').hidden=false;cur='';document.title='Gabinete de Curiosidades';
+    window.scrollTo(0,0);
+  }
+}
+$('q').addEventListener('input',e=>{q=e.target.value;sug()});
+$('q').addEventListener('keydown',e=>{
+  const it=[...$('sug').querySelectorAll('a')];
+  if(e.key==='Escape'){$('sug').hidden=true;return}
+  if(e.key==='ArrowDown'||e.key==='ArrowUp'){if(!it.length)return;e.preventDefault();sel=(sel+(e.key==='ArrowDown'?1:it.length-1))%it.length;it.forEach((x,i)=>x.classList.toggle('on',i===sel));it[sel].scrollIntoView({block:'nearest'})}
+  if(e.key==='Enter'&&it.length){e.preventDefault();it[Math.max(sel,0)].click()}
+});
+document.addEventListener('click',e=>{
+  const l=e.target.closest('a[data-k]');if(l&&!l.closest('.card')){pending=l.dataset.k;$('sug').hidden=true;if(location.hash===l.getAttribute('href')){e.preventDefault();route()}}
+  else if(!e.target.closest('.sbox'))$('sug').hidden=true;
+});
+$('rand').addEventListener('click',()=>{const a=ALL[Math.floor(Math.random()*ALL.length)];pending=a.k;if(location.hash==='#'+a.t.id)route();else location.hash=a.t.id});
+document.addEventListener('click',e=>{const b=e.target.closest('.fav');if(!b)return;const k=b.dataset.k;favs=favs.includes(k)?favs.filter(x=>x!==k):[...favs,k];saveF();document.querySelectorAll(`.fav[data-k="${k}"]`).forEach(x=>x.setAttribute('aria-pressed',favs.includes(k)));if(location.hash==='#favoritos')renderFavPage()});
+$('credits').innerHTML='Fotos: '+T.map(t=>`${t.n}: ${CRED[t.id][1]} (${CRED[t.id][2]})`).join('; ')+'. Todas via <a href="https://commons.wikimedia.org">Wikimedia Commons</a>, redimensionadas.';
+window.addEventListener('hashchange',route);
+const fit=()=>{
+  if($('home').hidden)return;
+  const hero=$('inicio'),hin=hero.firstElementChild,root=document.documentElement;
+  root.removeAttribute('data-fit');root.style.removeProperty('--dh');
+  const over=()=>hin.scrollHeight>hero.clientHeight-2||document.body.scrollHeight>innerHeight+1;
+  for(let l=1;l<=4&&over();l++)root.dataset.fit=l;
+  let dh=parseFloat(getComputedStyle(document.querySelector('#home .drawer .ph')).height)||80;
+  while(over()&&dh>26){dh-=6;root.style.setProperty('--dh',dh+'px')}
+};
+const fitRO=new ResizeObserver(fit);fitRO.observe(document.body);
+window.addEventListener('hashchange',()=>requestAnimationFrame(fit));
+document.fonts&&document.fonts.ready.then(fit);
+
+const fine=matchMedia('(hover:hover) and (pointer:fine)').matches&&!matchMedia('(prefers-reduced-motion:reduce)').matches;
+if(fine){
+  let tl=null;
+  document.addEventListener('pointermove',e=>{
+    const el=e.target.closest('.card,.trow');
+    if(tl&&tl!==el){tl.style.removeProperty('--rx');tl.style.removeProperty('--ry')}
+    tl=el;
+    if(el){const r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;el.style.setProperty('--ry',(x*(el.classList.contains('trow')?4:12)).toFixed(2)+'deg');el.style.setProperty('--rx',(-y*(el.classList.contains('trow')?4:10)).toFixed(2)+'deg')}
+  });
+  const st=$('stage'),cab=$('cab');
+  $('inicio').addEventListener('pointermove',e=>{const r=st.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;cab.style.setProperty('--cy',(x*8).toFixed(2)+'deg');cab.style.setProperty('--cx',(12-y*6).toFixed(2)+'deg')});
+  $('inicio').addEventListener('pointerleave',()=>{cab.style.removeProperty('--cy');cab.style.removeProperty('--cx')});
+}
+route();
+}
+</script>
+</body>
+</html>
