@@ -5,6 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Gabinete de Curiosidades: fatos curiosos sobre o universo, animais, história e mais</title>
 <meta name="description" content="Curiosidades surpreendentes organizadas em gavetas: universo, animais, corpo humano, mente, história, tecnologia, mistérios e casos reais.">
+<link rel="canonical" href="https://universodosfatos.com.br/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Gabinete de Curiosidades">
+<meta property="og:title" content="Gabinete de Curiosidades: fatos curiosos com fonte">
+<meta property="og:description" content="Curiosidades surpreendentes sobre o universo, animais, corpo humano, mente, história, tecnologia e mistérios, cada uma com a sua fonte.">
+<meta property="og:url" content="https://universodosfatos.com.br/">
+<meta property="og:image" content="https://universodosfatos.com.br/images/universo.jpg">
+<meta property="og:locale" content="pt_BR">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
@@ -224,6 +232,9 @@ body.is-home footer{display:none}
 .cred a{color:#fff}
 .credits{grid-column:1/-1;font-size:13px;color:#b7bdf5;margin:0}
 .credits a{text-decoration:underline}
+.legal{display:flex;flex-wrap:wrap;gap:6px 18px;margin:10px 0 6px}.legal a{color:#fff;font-weight:600}
+.ck{position:fixed;left:12px;right:12px;bottom:12px;z-index:50;max-width:760px;margin:0 auto;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:16px;padding:16px 18px;box-shadow:0 18px 40px -16px rgba(0,0,0,.45);display:flex;flex-wrap:wrap;gap:12px 16px;align-items:center}
+.ck[hidden]{display:none}.ck p{margin:0;flex:1 1 320px;font-size:15px;color:var(--soft)}.ck p a{color:var(--ink);text-decoration:underline}.ck div{display:flex;gap:8px}
 .novo{align-self:center;font-size:12px;font-weight:800;padding:3px 10px;border-radius:999px;background:var(--sun);color:#1b1500;margin-bottom:2px}
 </style>
 </head>
@@ -246,13 +257,14 @@ body.is-home footer{display:none}
 </div></section>
 </div>
 <div id="page" hidden></div>
+<div class="ck" id="ck" role="dialog" aria-label="Aviso de cookies" hidden><p>Usamos cookies e armazenamento local para lembrar suas preferências e, no futuro, para exibir anúncios. Você escolhe se aceita cookies de publicidade. Saiba mais na <a href="/privacidade/">Política de Privacidade</a>.</p><div><button class="btn ghost" type="button" id="ckNo">Recusar</button><button class="btn" type="button" id="ckYes">Aceitar</button></div></div>
 
 <footer class="band"><div class="wrap">
   <div><h3>Gabinete de Curiosidades</h3><p style="margin:0;max-width:46ch">Fatos curtos, conferidos e contados com cuidado. Onde a ciência ainda discute, a gente diz.</p></div>
   <div><b style="color:#fff">Temas</b><ul id="footNav" style="margin-top:8px"></ul></div>
   <div><b style="color:#fff">Explorar</b><ul style="margin-top:8px"><li><a href="#dia">Curiosidade do dia</a></li><li><a href="#favoritos">Seus favoritos</a></li><li><a href="#inicio">Página inicial</a></li></ul></div>
   <p class="credits" id="credits"></p>
-  <p class="fine">Os números são estimativas publicadas por pesquisadores e podem ser revistos com novos estudos. Prioridade editorial dos temas: Mistérios, Animais e Universo, Corpo humano (muito alto); História antiga, Casos inexplicáveis, Tecnologia e IA (alto); Mente e comportamento (muito alto).</p>
+  <p class="fine">Os números são estimativas publicadas por pesquisadores e podem ser revistos com novos estudos. Achou um erro? <a href="/contato/" style="text-decoration:underline">Avise a gente</a>.<span class="legal"><a href="/sobre/">Sobre</a><a href="/contato/">Contato</a><a href="/privacidade/">Política de Privacidade</a><a href="/termos/">Termos de uso</a><a href="#" id="ckOpen">Preferências de cookies</a></span>© 2026 Gabinete de Curiosidades · universodosfatos.com.br</p>
 </div></footer>
 
 <script>
@@ -387,7 +399,7 @@ const TODAY=ymd(new Date()),NEWSINCE=ymd(new Date(Date.now()-2*864e5));
 const ALL=[];T.forEach(t=>t.f.forEach((f,i)=>ALL.push({t,i,k:t.id+'-'+i,n:f[0],h:f[1],x:f[2],s:f[3],d:f[4]||''})));
 const byNew=(a,b)=>(b.d||'').localeCompare(a.d||'')||a.i-b.i;
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const IMG={"misterios": "images/misterios.jpg", "animais": "images/animais.jpg", "universo": "images/universo.jpg", "corpo": "images/corpo.jpg", "historia": "images/historia.jpg", "casos": "images/casos.jpg", "tecnologia": "images/tecnologia.jpg", "mente": "images/mente.jpg"};
+const IMG={"misterios": "/images/misterios.jpg", "animais": "/images/animais.jpg", "universo": "/images/universo.jpg", "corpo": "/images/corpo.jpg", "historia": "/images/historia.jpg", "casos": "/images/casos.jpg", "tecnologia": "/images/tecnologia.jpg", "mente": "/images/mente.jpg"};
 const CRED={"misterios": ["Stonehenge, Inglaterra", "Sumit Surai", "CC BY-SA 4.0", "Stonehenge_from_the_north.jpg"], "animais": ["Polvo-comum (Octopus vulgaris)", "H. Zell", "CC BY-SA 3.0", "Octopus_vulgaris_03.jpg"], "universo": ["Saturno visto pela sonda Cassini", "NASA / JPL / Space Science Institute", "domínio público", "Saturn_during_Equinox.jpg"], "corpo": ["Íris do olho humano", "Kamil Saitov", "CC BY 4.0", "Human_eye_iris_1.jpg"], "historia": ["Esfinge e Pirâmide de Quéops, Gizé", "kallerna", "CC BY-SA 4.0", "Great_Sphinx_of_Giza_and_Pyramid_of_Cheops.jpg"], "casos": ["O Mary Celeste, então chamado Amazon, em 1861", "autor desconhecido", "domínio público", "Mary_Celeste_as_Amazon_in_1861.jpg"], "tecnologia": ["Desenho do chip Intel 4004 (recorte)", "Wolfgang Stief", "CC0", "Intel_4004_Chip_Layout_(29983532570).jpg"], "mente": ["Cérebro humano conservado em frasco", "Gaetan Lee", "CC BY 2.0", "Human_brain_in_a_vat.jpg"]};
 const svg=id=>`<img class="ph" src="${IMG[id]}" alt="${CRED[id][0]}" loading="lazy" decoding="async">`;
 const credit=id=>{const c=CRED[id];return `Foto: ${c[0]}. ${c[1]}, ${c[2]}, via <a href="https://commons.wikimedia.org/wiki/File:${encodeURIComponent(c[3])}">Wikimedia Commons</a>. Redimensionada.`};
@@ -462,6 +474,11 @@ $('rand').addEventListener('click',()=>{const a=ALL[Math.floor(Math.random()*ALL
 document.addEventListener('click',e=>{const b=e.target.closest('.fav');if(!b)return;const k=b.dataset.k;favs=favs.includes(k)?favs.filter(x=>x!==k):[...favs,k];saveF();document.querySelectorAll(`.fav[data-k="${k}"]`).forEach(x=>x.setAttribute('aria-pressed',favs.includes(k)));if(location.hash==='#favoritos')renderFavPage()});
 $('credits').innerHTML='Fotos: '+T.map(t=>`${t.n}: ${CRED[t.id][1]} (${CRED[t.id][2]})`).join('; ')+'. Todas via <a href="https://commons.wikimedia.org">Wikimedia Commons</a>, redimensionadas.';
 window.addEventListener('hashchange',route);
+{const K='cookie-consent',get=()=>{try{return localStorage.getItem(K)}catch(e){return null}};
+ const set=v=>{try{localStorage.setItem(K,v)}catch(e){}window.adConsent=v;$('ck').hidden=true;document.dispatchEvent(new CustomEvent('consent',{detail:v}))};
+ window.adConsent=get();if(!window.adConsent)$('ck').hidden=false;
+ $('ckYes').addEventListener('click',()=>set('granted'));$('ckNo').addEventListener('click',()=>set('denied'));
+ $('ckOpen').addEventListener('click',e=>{e.preventDefault();$('ck').hidden=false});}
 const fit=()=>{
   if($('home').hidden)return;
   const hero=$('inicio'),hin=hero.firstElementChild,root=document.documentElement;
