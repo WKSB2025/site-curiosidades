@@ -507,7 +507,7 @@ function renderPage(t){
   const k=T.indexOf(t),pv=T[(k+T.length-1)%T.length],nx=T[(k+1)%T.length];
   document.title=t.n+' · Gabinete de Curiosidades';
   $('page').style.setProperty('--tc',`var(${t.c})`);
-  $('page').innerHTML=`<section class="hero band tp" style="background-image:linear-gradient(rgba(14,18,90,.62),rgba(14,18,90,.88)),url('${IMG[t.id]}')"><div class="wrap"><a class="back" href="#inicio">← Voltar ao gabinete</a><div class="head"><div><h1>${t.n}</h1><p>${t.d}</p><div class="meta"><span class="pill">${t.f.length} curiosidades</span><span class="pill">Potencial editorial: ${t.p}</span></div><p class="cred">${credit(t.id)}</p></div><div class="bigdrawer"><div class="drawer">${svg(t.id)}<b>Gaveta ${k+1} de ${T.length}</b></div></div></div></div></section>
+  $('page').innerHTML=`<section class="hero band tp" style="background-image:linear-gradient(rgba(14,18,90,.62),rgba(14,18,90,.88)),url('${IMG[t.id]}')"><div class="wrap"><a class="back" href="#inicio">← Voltar ao gabinete</a><div class="head"><div><h1>${t.n}</h1><p>${t.d}</p></div><div class="bigdrawer"><div class="drawer">${svg(t.id)}<b>Gaveta ${k+1} de ${T.length}</b></div></div></div></div></section>
   <section class="band sec"><div class="wrap"><div class="grid">${ALL.filter(a=>a.t===t).sort(byNew).map(a=>card(a)).join('')}</div></div></section>
   <section class="band"><div class="wrap pn"><a href="#${pv.id}" style="--tc:var(${pv.c})">${svg(pv.id)}<span><small>Gaveta anterior</small><b>${pv.n}</b></span></a><a class="nx" href="#${nx.id}" style="--tc:var(${nx.c})"><span><small>Próxima gaveta</small><b>${nx.n}</b></span>${svg(nx.id)}</a></div></section>`;
 }
