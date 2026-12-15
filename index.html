@@ -491,7 +491,7 @@ $('footNav').innerHTML=T.map(t=>`<li><a href="#${t.id}">${t.n}</a></li>`).join('
 $('drawers').innerHTML=T.map(t=>`<a class="drawer" href="#${t.id}" data-t="${t.id}">${svg(t.id)}<b><span class="lg">${t.n}</span><span class="sm">${SH[t.id]}</span></b><small>${t.f.length} curiosidades</small></a>`).join('');
 const PIC={};
 const slug=h=>h.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
-const pic=a=>{const p=PIC[slug(a.h)];return p?`<figure class="pic"><img src="images/c/${p[0]}" alt="${esc(p[1])}" loading="lazy" decoding="async"><figcaption>Foto: ${esc(p[2])}, ${esc(p[3])}, via <a href="https://commons.wikimedia.org/wiki/File:${encodeURIComponent(p[4])}" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>`:''};
+const pic=a=>{const p=PIC[slug(a.h)];return p?`<figure class="pic"><img src="images/c/${slug(a.h)}.jpg" alt="${esc(a.h)}" loading="lazy" decoding="async"><figcaption>Foto: ${esc(p[0])}, ${esc(p[1])}, via <a href="https://commons.wikimedia.org/wiki/File:${encodeURIComponent(p[2])}" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>`:''};
 const card=(a,num)=>`<article class="card" id="f-${a.k}" style="--tc:var(${a.t.c})">${a.d&&a.d>=NEWSINCE?'<span class="novo">Novo</span>':''}${pic(a)}<div class="n">${esc(a.n)}</div><h3>${esc(a.h)}</h3><p>${esc(a.x)}</p><div class="row"><span class="src">Fonte: ${esc(a.s)}</span><button class="fav" type="button" data-k="${a.k}" aria-pressed="${favs.includes(a.k)}" aria-label="Favoritar: ${esc(a.h)}">${heart}</button></div></article>`;
 const norm=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
 let sel=-1;
