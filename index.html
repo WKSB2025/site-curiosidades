@@ -82,6 +82,10 @@ nav.scroll a:hover,nav.scroll a[aria-current=true]{background:rgba(255,255,255,.
 .card p{margin:0;color:var(--soft);flex:1}
 .card .row{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:6px}
 .card .src{font-size:13px;color:var(--soft)}
+.card .pic{margin:-20px -20px 4px;width:calc(100% + 40px)}
+.card .pic img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:10px 10px 0 0}
+.card .pic figcaption{font-size:11px;color:var(--soft);padding:4px 10px 0;text-align:left}
+.card .pic figcaption a{color:inherit}
 .fav{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--soft);display:grid;place-items:center}
 .fav svg{width:20px;height:20px}
 .fav[aria-pressed=true]{color:var(--c4);border-color:color-mix(in srgb,var(--c4) 40%,transparent)}
@@ -485,7 +489,10 @@ const $=id=>document.getElementById(id);
 $('nav').innerHTML=T.map(t=>`<a href="#${t.id}" data-t="${t.id}">${SH[t.id]}</a>`).join('')+'<a href="#favoritos">Favoritos</a>';
 $('footNav').innerHTML=T.map(t=>`<li><a href="#${t.id}">${t.n}</a></li>`).join('');
 $('drawers').innerHTML=T.map(t=>`<a class="drawer" href="#${t.id}" data-t="${t.id}">${svg(t.id)}<b><span class="lg">${t.n}</span><span class="sm">${SH[t.id]}</span></b><small>${t.f.length} curiosidades</small></a>`).join('');
-const card=(a,num)=>`<article class="card" id="f-${a.k}" style="--tc:var(${a.t.c})">${a.d&&a.d>=NEWSINCE?'<span class="novo">Novo</span>':''}<div class="n">${esc(a.n)}</div><h3>${esc(a.h)}</h3><p>${esc(a.x)}</p><div class="row"><span class="src">Fonte: ${esc(a.s)}</span><button class="fav" type="button" data-k="${a.k}" aria-pressed="${favs.includes(a.k)}" aria-label="Favoritar: ${esc(a.h)}">${heart}</button></div></article>`;
+const PIC={};
+const slug=h=>h.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const pic=a=>{const p=PIC[slug(a.h)];return p?`<figure class="pic"><img src="images/c/${p[0]}" alt="${esc(p[1])}" loading="lazy" decoding="async"><figcaption>Foto: ${esc(p[2])}, ${esc(p[3])}, via <a href="https://commons.wikimedia.org/wiki/File:${encodeURIComponent(p[4])}" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>`:''};
+const card=(a,num)=>`<article class="card" id="f-${a.k}" style="--tc:var(${a.t.c})">${a.d&&a.d>=NEWSINCE?'<span class="novo">Novo</span>':''}${pic(a)}<div class="n">${esc(a.n)}</div><h3>${esc(a.h)}</h3><p>${esc(a.x)}</p><div class="row"><span class="src">Fonte: ${esc(a.s)}</span><button class="fav" type="button" data-k="${a.k}" aria-pressed="${favs.includes(a.k)}" aria-label="Favoritar: ${esc(a.h)}">${heart}</button></div></article>`;
 const norm=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
 let sel=-1;
 function sug(){
